@@ -1,5 +1,3 @@
-# HOME
-
 Welcome to the Faker.js-node-application, the open-source, wiki!
 
 This documentation is the main source of documentation for developers and analysts working with (or contributing to) the Faker.js Node Application project. If this is your first time hearing about Faker.js-node-application, we recommend starting with the Readme and the GitHub page provided.
